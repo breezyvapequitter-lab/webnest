@@ -439,4 +439,16 @@ html.lock{overflow:hidden}
   });
 })();
 </script>
+<script>
+(function(){
+  var api='https://abacus.jasoncameron.dev/hit/golivelebanon-site/';
+  var d=new Date().toISOString().slice(0,10);
+  try{
+    if(localStorage.getItem('gl_seen')===d) return;
+    localStorage.setItem('gl_seen',d);
+  }catch(e){}
+  fetch(api+'visitors');
+  fetch(api+'day-'+d);
+})();
+</script>
 </body></html>
