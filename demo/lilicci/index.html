@@ -230,7 +230,7 @@ footer p,footer a{font-size:15px;display:block;margin-bottom:6px}
       <p>Organic skincare and massage candles, handmade in Lebanon with shea butter, cocoa butter and pure essential oils. Nothing your skin doesn't need.</p>
       <div class="ctas">
         <a class="btn main" href="#shop">Shop the collection</a>
-        <a class="btn line" href="https://wa.me/96176466582" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chat with us</a>
+        <a class="btn line" href="https://wa.me/96181900002" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chat with us</a>
       </div>
     </div>
     <div class="heroimg">
@@ -319,7 +319,7 @@ footer p,footer a{font-size:15px;display:block;margin-bottom:6px}
       <div class="logo"><span class="seal" style="background:var(--cream);color:var(--green);box-shadow:inset 0 0 0 2px var(--cream),inset 0 0 0 3.5px rgba(14,70,52,.6)">L</span><span><span class="lw">Lilicci</span><span class="ls" style="display:block">Organic &amp; Natural Products</span></span></div>
       <p style="margin-top:16px;max-width:320px">Nature's goodness for your body and soul. Handmade in Lebanon.</p>
     </div>
-    <div><h4>Order</h4><a href="https://wa.me/96176466582" target="_blank" rel="noopener">WhatsApp +961 76 466 582</a><p>Delivery all over Lebanon</p><p>Cash on delivery</p></div>
+    <div><h4>Order</h4><a href="https://wa.me/96181900002" target="_blank" rel="noopener">Order on WhatsApp</a><p>Delivery all over Lebanon</p><p>Cash on delivery</p></div>
     <div><h4>Follow</h4><a href="https://instagram.com/lilicci.co" target="_blank" rel="noopener">Instagram @lilicci.co</a></div>
   </div>
   <div class="fb"><span>© 2026 Lilicci</span><span>Demo preview, prices are examples</span></div>
@@ -379,7 +379,7 @@ function sendOrder(){
   let m='Hello Lilicci! I would like to order:\n';
   ids.forEach(i=>{const p=P.find(x=>x.id===i);m+=`- ${cart[i]} x ${p.n} ($${p.p*cart[i]})\n`});
   m+=`Total: ${$('#total').textContent}\nName: ${$('#nm').value||'-'}\nAddress: ${$('#ad').value||'-'}\nPayment: cash on delivery`;
-  window.open('https://wa.me/96176466582?text='+encodeURIComponent(m),'_blank');
+  window.open('https://wa.me/96181900002?text='+encodeURIComponent(m),'_blank');
 }
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;document.querySelectorAll('.card').forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.c!==f))});
