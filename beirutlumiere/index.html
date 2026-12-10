@@ -66,6 +66,7 @@ header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid 
 :root[lang=ar] .tabs button{letter-spacing:0;font-size:14px}
 .tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 12px}@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);gap:34px 20px}}
+.pc{display:flex;flex-direction:column}.pc p{flex:1}.pc .btn{margin-top:auto}
 .pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sf)}
 .pc img{width:100%;height:100%;object-fit:cover;display:block}
 .rb{position:absolute;top:10px;inset-inline-start:10px;background:#fff;font:600 9.5px var(--D);letter-spacing:.16em;text-transform:uppercase;padding:5px 9px}
@@ -233,7 +234,7 @@ h_eb:'hand-poured in beirut',h_t:'We light the scene.',h_p:'A Beirut-based ateli
 a_eb:'about',a_t:'A creative atelier lighting up Beirut.',a_p1:'Beirut Lumière is a candle and event decor atelier. We pour every candle by hand in small batches, with scents drawn from the streets, sea and mountains of Lebanon.',a_p2:'The same light goes into our events. We style weddings, engagements, iftars and private dinners with candles, lanterns and warm, simple tablescapes, and we take care of everything from setup to pickup.',m1:'Candles for your home',m2:'Gifts, wrapped & personalized',m3:'Events, styled end to end',
 w_eb:'our candles',w_t:'Made by hand, made to stand out.',c_p:'Creative, structural candles, poured by hand with love and detail, and fully customizable. Tap “Order on WhatsApp” and we’ll confirm availability and delivery.',
 cats:['All','Tapers','Pillars','Centrepieces','Gift boxes'],order:'Order on WhatsApp',best:'Bestseller',nw:'New',xm:'Christmas',
-msg_o:p=>`Hello Beirut Lumière! I'd like to order "${p}". Is it available for delivery?`,
+msg_o:(p,u)=>`Hello Beirut Lumière! I'd like to order "${p}". Is it available for delivery?\n\n${u}`,
 g_eb:'gifting',g_t:'Made to be gifted',g_p:'Pick the perfect occasion for a candle gift. Tap one and tell us about it on WhatsApp.',
 gifts:[['Simple gifts','Wrapped and ready for birthdays, housewarmings or just because.'],['Wedding & baby shower favors','Names, dates, colors and scents, all designed around your day.'],['Seasons & holidays','Special editions for Ramadan, Christmas, Easter and every season worth celebrating.'],['Gift boxes','Three or more candles, beautifully boxed.'],['Corporate gifting','Branded candles for clients and teams at Ramadan, Christmas and year-end.'],['And more','Have something else in mind? Tell us and we’ll make it happen.']],
 msg_g:g=>`Hello Beirut Lumière! I'm interested in: ${g}`,
@@ -254,7 +255,7 @@ h_eb:'مصبوبة يدوياً في بيروت',h_t:'نضيء المشهد.',h_
 a_eb:'من نحن',a_t:'أتيليه إبداعي يضيء بيروت.',a_p1:'بيروت لوميير متجر شموع واستوديو لديكور المناسبات. نصبّ كل شمعة يدوياً بكميات صغيرة، بروائح مستوحاة من شوارع لبنان وبحره وجباله.',a_p2:'والضوء نفسه نحمله إلى مناسباتكم. ننسّق الأعراس والخطوبات والإفطارات والعشاءات الخاصة بالشموع والفوانيس وطاولات دافئة وبسيطة، ونتولّى كل شيء من التركيب حتى الاستلام.',m1:'شموع لبيتك',m2:'هدايا مغلّفة ومخصّصة',m3:'مناسبات بتنسيق متكامل',
 w_eb:'شموعنا',w_t:'صُنعت باليد لتتميّز.',c_p:'شموع إبداعية بتصاميم منحوتة، مصبوبة يدوياً بحبّ وعناية بالتفاصيل، وقابلة للتخصيص بالكامل. اضغط «اطلب عبر واتساب» وسنؤكد لك التوفّر والتوصيل.',
 cats:['الكل','شموع طويلة','شموع عمودية','قطع مركزية','علب هدايا'],order:'اطلب عبر واتساب',best:'الأكثر طلباً',nw:'جديد',xm:'الميلاد',
-msg_o:p=>`مرحباً بيروت لوميير! أودّ طلب "${p}". هل هي متوفّرة للتوصيل؟`,
+msg_o:(p,u)=>`مرحباً بيروت لوميير! أودّ طلب "${p}". هل هي متوفّرة للتوصيل؟\n\n${u}`,
 g_eb:'الهدايا',g_t:'مصنوعة لتُهدى',g_p:'اختر المناسبة المثالية لهدية من الشموع، واضغط عليها لتخبرنا عنها عبر واتساب.',
 gifts:[['هدايا بسيطة','مغلّفة وجاهزة لأعياد الميلاد والمنازل الجديدة أو بلا مناسبة.'],['توزيعات الأعراس واستقبال المواليد','الأسماء والتواريخ والألوان والروائح، كلها مصمّمة حول يومكم.'],['المواسم والأعياد','إصدارات خاصة لرمضان والميلاد والفصح، ولكل موسم يستحق الاحتفال.'],['علب هدايا','ثلاث شموع أو أكثر، في علبة أنيقة.'],['هدايا الشركات','شموع بشعار شركتكم للعملاء والفرق في رمضان والأعياد ونهاية السنة.'],['والمزيد','لديكم فكرة أخرى؟ أخبرونا وسنحقّقها.']],
 msg_g:g=>`مرحباً بيروت لوميير! أنا مهتم بـ: ${g}`,
@@ -293,7 +294,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 function grid(){const t=T[L];
  $('tabs').innerHTML=t.cats.map((c,i)=>`<button class="${i===tab?'on':''}" onclick="tab=${i};grid()">${c}</button>`).join('');
  $('grid').innerHTML=P.filter(p=>!tab||p[1]===CK[tab]).map(p=>{const[n,d]=L==='ar'?p[4]:p[3];const r=p[2]?`<span class="rb">${t[p[2]]}</span>`:'';
-  return `<div class="pc"><div class="im"><img loading="lazy" decoding="async" src="${IMG[p[0]]}" alt="${esc(n)}">${r}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><a class="btn ink" target="_blank" rel="noopener" href="${wa(t.msg_o(n))}">${WAI}${t.order}</a></div>`}).join('');}
+  return `<div class="pc"><div class="im"><img loading="lazy" decoding="async" src="${IMG[p[0]]}" alt="${esc(n)}">${r}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><a class="btn ink" target="_blank" rel="noopener" href="${wa(t.msg_o(n,'https://golivelebanon.site/beirutlumiere/p-'+p[0]))}">${WAI}${t.order}</a></div>`}).join('');}
 function custom(){const t=T[L];
  $('csw').innerHTML=WX.map((c,i)=>`<button class="${i===cw?'on':''}" style="background:${c}" aria-label="${t.wax[i]}" title="${t.wax[i]}" onclick="cw=${i};custom()"></button>`).join('');
  $('csc').innerHTML=SC.map((s,i)=>`<button class="${i===cs?'on':''}" onclick="cs=${i};custom()">${(L==='ar'?s[2]:s[1])[0]}</button>`).join('');
