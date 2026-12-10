@@ -28,7 +28,7 @@ sec,section{display:block}
 /* header */
 header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--ln)}
 .hd{height:62px;display:flex;align-items:center;gap:14px}
-.wm{line-height:.95;margin-inline-end:auto}
+.wm{line-height:0;margin-inline-end:auto}.wm img{height:44px;width:auto;display:block}
 .wm b{display:block;font:800 22px Disp,Arial,sans-serif;letter-spacing:-.03em;text-transform:lowercase}
 .wm small{display:block;font:500 9px Disp,Arial,sans-serif;letter-spacing:.48em;color:var(--mu);margin-top:3px}
 .nav{display:none;gap:26px;font:500 13px var(--D);letter-spacing:.14em;text-transform:lowercase;color:var(--mu)}
@@ -149,7 +149,7 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
 </style></head>
 <body>
 <header><div class="wrap hd">
-  <a class="wm" href="#top"><b>beirut lumière</b><small>candles & events</small></a>
+  <a class="wm" href="#top"><img src="logo.png" alt="Beirut Lumière" width="91" height="44"></a>
   <nav class="nav"><a href="#about" data-t="n1"></a><a href="#shop" data-t="n2"></a><a href="#events" data-t="n3"></a><a href="#reach" data-t="n4"></a></nav>
   <div class="lang"><button id="l-en" class="on" onclick="setLang('en')">EN</button><button id="l-ar" onclick="setLang('ar')">عربي</button></div>
 </div></header>
@@ -220,7 +220,7 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
   </div></div>
 </div></section>
 </main>
-<footer><div class="wrap ft"><b style="font:800 18px Disp,Arial;color:var(--ink);text-transform:lowercase">beirut lumière</b><span data-t="foot"></span></div></footer>
+<footer><div class="wrap ft"><img src="logo.png" alt="Beirut Lumière" style="height:40px;width:auto;display:block"><span data-t="foot"></span></div></footer>
 <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
 <script>
 const IMG={"arch": "arch.jpg", "black-forest": "black-forest.jpg", "cranberry": "cranberry.jpg", "giftbox": "giftbox.jpg", "gold-silver": "gold-silver.jpg", "olive-pillars": "olive-pillars.jpg", "rainbow-tapers": "rainbow-tapers.jpg", "textured": "textured.jpg", "twisted": "twisted.jpg"};
