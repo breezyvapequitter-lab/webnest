@@ -321,7 +321,7 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
 <footer><div class="wrap ft"><img src="logo.png" alt="Beirut Lumière" style="height:40px;width:auto;display:block"><span data-t="foot"></span></div></footer>
 <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
 <script>
-const IMG={"arch": "arch.jpg", "black-forest": "black-forest.jpg", "cranberry": "cranberry.jpg", "giftbox": "giftbox.jpg", "gold-silver": "gold-silver.jpg", "olive-pillars": "olive-pillars.jpg", "rainbow-tapers": "rainbow-tapers.jpg", "textured": "textured.jpg", "twisted": "twisted.jpg"};
+const IMG={"arch": "arch.jpg", "black-forest": "black-forest.jpg", "blanket": "blanket.jpg", "cranberry": "cranberry.jpg", "ev-bunny": "ev-bunny.jpg", "ev-fairy": "ev-fairy.jpg", "ev-italian": "ev-italian.jpg", "ev-lemon": "ev-lemon.jpg", "ev-midnight-palms": "ev-midnight-palms.jpg", "ev-pearl-ever": "ev-pearl-ever.jpg", "ev-pearl-sea": "ev-pearl-sea.jpg", "ev-peony": "ev-peony.jpg", "ev-silver-bloom": "ev-silver-bloom.jpg", "fantasy-straight": "fantasy-straight.jpg", "fantasy-twisted": "fantasy-twisted.jpg", "giftbox": "giftbox.jpg", "gilded": "gilded.jpg", "gold-silver": "gold-silver.jpg", "golden-bee": "golden-bee.jpg", "olive-pillars": "olive-pillars.jpg", "rainbow-tapers": "rainbow-tapers.jpg", "silver-tulip": "silver-tulip.jpg", "textured": "textured.jpg", "tulip": "tulip.jpg", "twisted": "twisted.jpg"};
 const WA='9613266637',wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,$=id=>document.getElementById(id);
 const WAI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
 const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
@@ -340,7 +340,7 @@ k_eb:'make your own',k_t:'A candle with your name on it.',k_p:'For weddings, bab
 msg_k:(c,s,l,q)=>`Hello Beirut Lumière! I'd like a custom candle:\nWax color: ${c}\nScent: ${s}\nLabel: ${l}\nQuantity: ${q}`,
 wax:['Ivory','Blush','Sage','Sky','Gold','Black','Ruby'],
 e_eb:'events',e_t:'Decor that sets the scene.',e_p:'Candlelit decor and custom guest favors, from intimate dinners to full weddings, all made to match your theme and vision.',
-evs:[['Event decor','Ivory glow'],['Event decor','Midnight tapers'],['Christmas table','Cranberry & pine'],['Event decor','Gold & silver'],['Guest favors','Olive branch pillars']],
+evs:[['Event decor','Pearl Ever After'],['Giveaway','Lemon Baskets'],['Event decor','Italian Dream'],['Giveaway','Pearl of the Sea'],['Event decor','Bunny Brunch'],['Event decor','Fairy Village'],['Giveaway','Silver Bloom'],['Event decor','Midnight Palms'],['Giveaway','Peony Keepsake'],['Event decor','Ivory glow'],['Event decor','Midnight tapers'],['Christmas table','Cranberry & pine']],
 wwd:'What we do',occ:[['Weddings & Engagements','Candle walls and favors with your initials, in your theme colors.'],['Baby Showers','Baby’s name on every favor, in ideas guests haven’t seen before.'],['Iftars & Suhoors','Lanterns, brass and crescent candles for warm Ramadan tables.'],['Birthdays','Unique themed tables and favors with their name or initials.'],['Corporate Dinners','Logo candles and tables styled in your brand colors.'],['Private Dinners','Custom candlelit tables, for twelve guests or two hundred.']],
 hiw:'How it works',steps:[['You tell us about the day','Share the date, venue, guest count and your vision.'],['We co-create the concept','We shape the look together, then send a clear quote.'],['We set up on the day','Our team arrives early, styles and lights the room.'],['We pack up after','We collect everything after, so you enjoy the night.']],
 ev_c:'Reach out on WhatsApp',msg_e:'Hello Beirut Lumière! I’d like to enquire about an event.',
@@ -361,15 +361,20 @@ k_eb:'صمّم شمعتك',k_t:'شمعة باسمك.',k_p:'للأعراس واس
 msg_k:(c,s,l,q)=>`مرحباً بيروت لوميير! أودّ شمعة مخصّصة:\nلون الشمع: ${c}\nالرائحة: ${s}\nالاسم: ${l}\nالكمية: ${q}`,
 wax:['عاجي','وردي','أخضر مريمية','أزرق سماوي','ذهبي','أسود','أحمر ياقوتي'],
 e_eb:'المناسبات',e_t:'ديكور يصنع المشهد.',e_p:'ديكور على ضوء الشموع وتوزيعات مخصّصة للضيوف، من العشاءات الصغيرة إلى الأعراس الكاملة، وكلها تناسب موضوعكم ورؤيتكم.',
-evs:[['ديكور المناسبات','توهّج عاجي'],['ديكور المناسبات','شموع منتصف الليل'],['طاولة الميلاد','التوت البري والصنوبر'],['ديكور المناسبات','ذهب وفضة'],['توزيعات','غصن الزيتون']],
+evs:[['ديكور المناسبات','Pearl Ever After'],['توزيعات','Lemon Baskets'],['ديكور المناسبات','Italian Dream'],['توزيعات','Pearl of the Sea'],['ديكور المناسبات','Bunny Brunch'],['ديكور المناسبات','Fairy Village'],['توزيعات','Silver Bloom'],['ديكور المناسبات','Midnight Palms'],['توزيعات','Peony Keepsake'],['ديكور المناسبات','توهّج عاجي'],['ديكور المناسبات','شموع منتصف الليل'],['طاولة الميلاد','التوت البري والصنوبر']],
 wwd:'ماذا نقدّم',occ:[['الأعراس والخطوبات','جدران شموع وتوزيعات بالأحرف الأولى، بألوان تناسب موضوعكم.'],['استقبال المواليد','توزيعات باسم المولود، بأفكار لم يرها ضيوفكم من قبل.'],['الإفطارات والسحور','موائد رمضانية دافئة بالفوانيس والنحاس وشموع الهلال.'],['أعياد الميلاد','طاولات بمواضيع فريدة وتوزيعات باسم صاحب المناسبة.'],['عشاءات الشركات','شموع بشعاركم وطاولات بألوان علامتكم.'],['العشاءات الخاصة','طاولات على ضوء الشموع، لاثني عشر ضيفاً أو لمئتين.']],
 hiw:'كيف نعمل',steps:[['تخبروننا عن يومكم','شاركونا التاريخ والمكان وعدد الضيوف ورؤيتكم.'],['نبتكر الفكرة معاً','نصمّم الشكل معاً ثم نرسل عرض السعر.'],['نجهّز في يوم المناسبة','يصل فريقنا باكراً وينسّق المكان ويضيئه.'],['نستلم بعد المناسبة','نستلم كل شيء بعدها لتستمتعوا بالسهرة.']],
 ev_c:'تواصل معنا عبر واتساب',msg_e:'مرحباً بيروت لوميير! أودّ الاستفسار عن مناسبة.',
 r_eb:'تواصل معنا',r_t:'مستعدّون لنُضيء معاً؟',r_p:'أرسلوا لنا التفاصيل عبر واتساب. سنحرص على الردّ بأسرع وقت ممكن مع عرض سعر.',
 f_n:'الاسم',f_o:'المناسبة',f_d:'التاريخ',f_g:'عدد الضيوف (اختياري)',f_v:'المكان أو المنطقة (اختياري)',f_m:'أخبرونا أكثر عمّا تخطّطون له',f_s:'تحدّث معنا عبر واتساب',f_h:'يفتح واتساب مع تفاصيلكم جاهزة.',f_e:'أضيفوا اسمكم لنعرف لمن نردّ.',opts:['هدية','لنفسي'],
 k:['الاسم','المناسبة','التاريخ','عدد الضيوف','المكان','ملاحظات'],c1:'راسلونا',c2:'تابعونا',c3:'زورونا',addr:'قريطم، بيروت، لبنان',foot:'شموع ومناسبات · بيروت، لبنان'}};
-const P=[['twisted','tapers','best',['Fantasy Land (Twisted)','The rainbow spirit, with spiral tapers that twist as they rise.'],['أرض الخيال (ملتوية)','روح قوس القزح، بشموع حلزونية تلتفّ كلما ارتفعت.']],
-['rainbow-tapers','tapers','',['Fantasy Land (Straight)','A rainbow of tall tapers, set side by side for a joyful centerpiece.'],['أرض الخيال (مستقيمة)','قوس قزح من الشموع الطويلة، متجاورة في قطعة مركزية مبهجة.']],
+const P=[['fantasy-twisted','tapers','best',['Fantasy Land (Twisted)','The rainbow spirit, with spiral tapers that twist as they rise.'],['أرض الخيال (ملتوية)','روح قوس القزح، بشموع حلزونية تلتفّ كلما ارتفعت.']],
+['fantasy-straight','tapers','',['Fantasy Land (Straight)','A rainbow of tall tapers, set side by side for a joyful centerpiece.'],['أرض الخيال (مستقيمة)','قوس قزح من الشموع الطويلة، متجاورة في قطعة مركزية مبهجة.']],
+['tulip','centre','best',['Tulip Candles','Lifelike tulip and rose candles, in bouquets that never wilt.'],['شموع التوليب','شموع توليب وورود كأنها حقيقية، في باقات لا تذبل.']],
+['blanket','tapers','',['Blanket Candle Set','Gold-marbled ivory tapers rising from a draped gold base.'],['مجموعة البطانية','شموع عاجية برخام ذهبي ترتفع من قاعدة ذهبية منسدلة.']],
+['golden-bee','pillars','',['Golden Bee','Textured ivory pillars, each finished with a bronze bee charm.'],['النحلة الذهبية','شموع عمودية عاجية بملمس منحوت، تزيّنها نحلة برونزية.']],
+['silver-tulip','centre','nw',['Silver Tulip Vessel','Ivory tulip candles floating in a polished silver vessel.'],['وعاء التوليب الفضي','شموع توليب عاجية في وعاء فضي لامع.']],
+['gilded','tapers','xm',['Gilded Baubles','Tall tapers rising from gold-leafed spheres in festive shades.'],['كرات مذهّبة','شموع طويلة ترتفع من كرات بورق الذهب بألوان احتفالية.']],
 ['gold-silver','tapers','nw',['Gold & silver holders','Sculpted gold and silver holders with matching tapers.'],['حاملات ذهبية وفضية','حاملات منحوتة بالذهبي والفضي مع شموع متناسقة.']],
 ['textured','pillars','',['Textured pillar trio','Hand-textured pillars in deep red and bronze.'],['ثلاثية الشموع المنحوتة','شموع عمودية بملمس منحوت يدوياً بالأحمر والبرونزي.']],
 ['olive-pillars','pillars','best',['Olive branch pillars','Ivory pillars hand-painted with olive branches.'],['شموع غصن الزيتون','شموع عاجية مرسومة يدوياً بأغصان الزيتون.']],
@@ -385,7 +390,7 @@ const SC=[['#A889B0',['Gemmayzeh Nights','Jasmine-scented evenings on the Gemmay
 ['#C98A45',['Souk el Tawileh','Saffron, cardamom and amber from the old souk.','Cardamom, saffron','Amber, sandalwood'],['سوق الطويلة','زعفران وهيل وعنبر من السوق القديم.','الهيل، الزعفران','العنبر، خشب الصندل']],
 ['#BDB5A8',['Byblos Stone','Sun-warmed stone by the ancient harbour.','Bergamot, sage','Vetiver, warm stone'],['حجر جبيل','حجارة دافئة بالشمس قرب المرفأ العتيق.','البرغموت، المريمية','نجيل الهند، الحجر الدافئ']]];
 const WX=['#F1E4CE','#EBC3BC','#B9C6A8','#BFD3DD','#D9B98C','#2A2826','#B3262E'];
-const EVI=['arch','black-forest','cranberry','gold-silver','olive-pillars'];
+const EVI=['ev-pearl-ever','ev-lemon','ev-italian','ev-pearl-sea','ev-bunny','ev-fairy','ev-silver-bloom','ev-midnight-palms','ev-peony','arch','black-forest','cranberry'];
 let L='en',tab=0,cw=0,cs=0,cq=1;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(p){const t=T[L];const[n,d]=L==='ar'?p[4]:p[3];const r=p[2]?`<span class="rb">${t[p[2]]}</span>`:'';return `<div class="pc"><div class="im"><img loading="lazy" decoding="async" src="${IMG[p[0]]}" alt="${esc(n)}">${r}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><a class="btn ink" target="_blank" rel="noopener" href="${wa(t.msg_o(n,'https://golivelebanon.site/beirutlumiere/p-'+p[0]))}">${WAI}${t.order}</a></div>`}
@@ -398,7 +403,7 @@ function hcard(p){const t=T[L];const[n,d]=L==='ar'?p[4]:p[3];const r=p[2]?`<span
 function scent(){const t=T[L];$('hst').innerHTML=SC.map((x,i)=>`<button class="${i===hs?'on':''}" onclick="hs=${i};scent()">${(L==='ar'?x[2]:x[1])[0]}</button>`).join('');const x=SC[hs],c=L==='ar'?x[2]:x[1];
  $('hsp').innerHTML=`<div><p class="nm">${c[0]}</p><p class="ds">${c[1]}</p></div><div class="sjar" aria-hidden="true"><div class="bj" style="--wax:${x[0]}"><div class="wk"></div><div class="fm"></div></div></div><dl><div><dt>${t.top}</dt><dd>${c[2]}</dd></div><div><dt>${t.base}</dt><dd>${c[3]}</dd></div></dl>`}
 function home(){const t=T[L];
- $('hcar').innerHTML=[0,1,4,2,3,5,6,7,8].map(i=>hcard(P[i])).join('')+`<a class="hc more" href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener"><b>${t.more_t}</b><span>${t.more_s}</span><span dir="ltr">@beirutlumiere</span></a>`;
+ $('hcar').innerHTML=P.map(hcard).join('')+`<a class="hc more" href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener"><b>${t.more_t}</b><span>${t.more_s}</span><span dir="ltr">@beirutlumiere</span></a>`;
  $('hcwa').innerHTML=WAI+t.order;$('hcwa').href=wa(L==='ar'?'مرحباً بيروت لوميير! أودّ طلب بعض الشموع.':"Hello Beirut Lumière! I'd like to order some candles.");
  const icn=['candle','rings','moon','gift','case','plus'];$('hgt').innerHTML=t.gifts.map((g,i)=>`<a href="${wa(t.msg_g(g[0]))}" target="_blank" rel="noopener"><span class="ic">${ic(I[icn[i]])}</span><h3>${g[0]}</h3></a>`).join('');
  scent();
