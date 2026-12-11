@@ -235,12 +235,50 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
 .eband .lede{color:var(--mu);margin:10px 0 18px;max-width:620px}
 .yband{background:#0B0B0B;color:#F1EFE7;text-align:center;padding:64px 0}
 .yband h2{font-size:clamp(32px,7.4vw,50px)}.yband p{color:#ABA69B;margin:10px auto 20px;max-width:520px}
+
+/* v6 tweaks */
+.hcar,.rail{scroll-padding-inline:20px}
+header{position:sticky;top:12px;z-index:40;background:transparent;border:0;height:0;padding:0 14px}
+header .hd{height:auto;max-width:1110px;margin:0 auto;padding:8px 10px 8px 18px;background:color-mix(in srgb,#F1EFE7 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--ln);box-shadow:0 14px 36px -14px rgba(0,0,0,.45);position:relative}
+:root[dir=rtl] header .hd{padding:8px 18px 8px 10px}
+header .wm img{height:38px}
+.lang button{height:36px;padding:0 14px}
+.mb{width:42px;height:36px;border:1px solid var(--ln);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin-inline-start:6px}
+.mb span{display:block;width:17px;height:1.5px;background:#0B0B0B;transition:transform .2s}
+header.open .mb span:first-child{transform:translateY(3.25px) rotate(45deg)}header.open .mb span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+.mm{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;background:#F1EFE7;border:1px solid var(--ln);box-shadow:0 14px 36px -14px rgba(0,0,0,.45);padding:6px 0}
+header.open .mm{display:flex}.mm a{padding:14px 22px;font:500 16px var(--D);letter-spacing:.12em;text-transform:lowercase;color:var(--mu)}.mm a.on{color:var(--ink)}
+:root[lang=ar] .mm a{letter-spacing:0}
+@media(min-width:900px){.mb{display:none}}
+.hero .hg2{padding-top:96px}
+.view[data-v]:not([data-v=home]) > section:first-child{padding-top:110px}
+.stage2{height:340px;contain:none;margin-bottom:26px}
+.stage2>.bj{transform:scale(1.05)}.stage2 .sm{transform:scale(.6)}
+.glow{top:30%;width:440px;height:440px}
+.car-wrap{position:relative}
+.cbtn{position:absolute;z-index:3;width:44px;height:44px;display:grid;place-items:center;background:#F1EFE7;color:#0B0B0B;box-shadow:0 8px 20px -8px rgba(0,0,0,.6)}
+.cbtn svg{width:18px;height:18px}.cbtn.p{inset-inline-start:8px}.cbtn.n{inset-inline-end:8px}
+:root[dir=rtl] .cbtn svg{transform:scaleX(-1)}
+.car-wrap.hc-w .cbtn{top:141px;transform:translateY(-50%)}.car-wrap.ev-w .cbtn{top:180px;transform:translateY(-50%)}
+.lrn{margin-top:20px}
+.btn .arr{width:16px;height:16px}
+.ftx{background:#fff;border-top:1px solid #E4E1D6;padding:26px 0 100px}
+.ftx .nm{font:600 1.15rem var(--D);letter-spacing:.04em;color:#0B0B0B;margin-bottom:18px}
+.ftx .ci{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ftx .ci a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;color:#0B0B0B;min-width:0}
+.ftx .fi{width:38px;height:38px;border-radius:50%;background:#0B0B0B;color:#fff;display:grid;place-items:center}.ftx .fi svg{width:16px;height:16px}
+.ftx small{display:block;font:600 .58rem var(--D);letter-spacing:.14em;text-transform:uppercase;color:#8A867D}
+:root[lang=ar] .ftx small{letter-spacing:0;font-size:.75rem}
+.ftx .ci span{font-size:.76rem;line-height:1.3;overflow-wrap:anywhere}
+@media(min-width:900px){.ftx{padding-bottom:30px}.ftx .wrap{display:flex;justify-content:space-between;align-items:center}.ftx .nm{margin:0}.ftx .ci{display:flex;gap:28px}.ftx .ci a{flex-direction:row;text-align:start}}
 </style></head>
 <body>
 <header><div class="wrap hd">
   <a class="wm" href="#/home"><img src="logo.png" alt="Beirut Lumière" width="91" height="44"></a>
   <nav class="nav"><a href="#/home" data-r="home" data-t="t1"></a><a href="#/candles" data-r="candles" data-t="t2"></a><a href="#/events" data-r="events" data-t="t3"></a><a href="#/gifts" data-r="gifts" data-t="t4"></a><a href="#/contact" data-r="contact" data-t="t5"></a></nav>
-  <div class="lang"><button id="l-en" class="l-en on" onclick="setLang('en')">EN</button><button id="l-ar" class="l-ar" onclick="setLang('ar')">عربي</button></div>
+  <div class="lang"><button id="l-en" class="l-en on" onclick="setLang('en')">English</button><button id="l-ar" class="l-ar" onclick="setLang('ar')">عربي</button></div>
+  <button class="mb" id="mb" aria-label="Menu" onclick="document.querySelector('header').classList.toggle('open')"><span></span><span></span></button>
+  <nav class="mm" id="mm"><a href="#/home" data-r="home" data-t="t1"></a><a href="#/candles" data-r="candles" data-t="t2"></a><a href="#/events" data-r="events" data-t="t3"></a><a href="#/gifts" data-r="gifts" data-t="t4"></a><a href="#/contact" data-r="contact" data-t="t5"></a></nav>
 </div></header>
 <main id="top"><div class="view" data-v="home"><section class="hero"><div class="wrap hg2">
   <div class="stage2" id="hs" aria-hidden="true"><div class="glow"></div>
@@ -251,22 +289,22 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
   <div><h1 data-t="h_t"></h1>
   <div class="ctas"><a class="btn cream" href="#/candles" data-t="h_c1"></a><a class="btn ghost" href="#/contact" data-t="h_c2"></a></div></div>
 </div></section><section class="sec sf" id="about"><div class="wrap about">
-  <div><span class="eb" data-t="a_eb"></span><h2 data-t="a_t"></h2></div>
+  <div><span class="eb" data-t="a_eb"></span><h2 data-t="a_t"></h2><a class="btn ink lrn" href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener"><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="a_cta"></span></a></div>
   <div><p data-t="a_p1"></p><p data-t="a_p2"></p></div>
 </div></section><section class="sec" style="padding-bottom:40px"><div class="wrap">
   <span class="eb" data-t="ow_eb"></span><h2 style="font-size:clamp(34px,8vw,54px)" data-t="w_t"></h2><p style="color:var(--mu);margin-top:12px" data-t="ow_p"></p>
-  <div class="ow-ctas"><a class="btn ink" href="#/candles" data-t="ow_c"></a><a class="btn line" href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener" data-t="ow_ig"></a></div>
+  <div class="ow-ctas"><a class="btn ink" href="#/candles"><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="ow_c"></span></a><a class="btn line" href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener"><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span data-t="ow_ig"></span></a></div>
 </div></section>
 <section class="cband"><div class="wrap">
   <h2 data-t="t2"></h2><p class="lede" data-t="hc_p"></p><a class="btn cream" id="hcwa" target="_blank" rel="noopener"></a>
-  <div class="hcar" id="hcar"></div>
+  <div class="car-wrap hc-w"><button class="cbtn p" aria-label="Previous" onclick="slide(this,-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="hcar" id="hcar"></div><button class="cbtn n" aria-label="Next" onclick="slide(this,1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   <p class="blk2" data-t="g_t"></p><p data-t="g_p2"></p><div class="gt" id="hgt"></div>
   <p class="blk2" data-t="s_t"></p><p data-t="s_pick"></p>
   <div class="sbox"><div class="stabs" id="hst"></div><div class="spanel" id="hsp"></div></div>
 </div></section>
 <section class="eband"><div class="wrap">
   <h2 data-t="t3"></h2><p class="lede" data-t="e_p"></p><a class="btn ink" id="hewa" target="_blank" rel="noopener"></a>
-  <div class="rail" id="hrail" style="margin-top:24px"></div>
+  <div class="car-wrap ev-w" style="margin-top:24px"><button class="cbtn p" aria-label="Previous" onclick="slide(this,-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="rail" id="hrail"></div><button class="cbtn n" aria-label="Next" onclick="slide(this,1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   <h3 class="subt" data-t="wwd"></h3><div class="boxes" id="hocc" style="margin-bottom:40px"></div>
   <h3 class="subt" data-t="hiw"></h3><div class="steps" id="hsteps"></div>
 </div></section>
@@ -279,7 +317,7 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
   <div class="scs" id="scs"></div>
 </div></section></div><div class="view" data-v="events"><section class="sec" id="events"><div class="wrap">
   <div class="sh"><span class="eb" data-t="e_eb"></span><h2 data-t="e_t"></h2><p data-t="e_p"></p></div>
-  <div class="rail" id="rail"></div>
+  <div class="car-wrap ev-w"><button class="cbtn p" aria-label="Previous" onclick="slide(this,-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="rail" id="rail"></div><button class="cbtn n" aria-label="Next" onclick="slide(this,1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   <h3 class="subt" data-t="wwd"></h3><div class="boxes" id="occ" style="margin-bottom:40px"></div>
   <h3 class="subt" data-t="hiw"></h3><div class="steps" id="steps"></div>
   <a class="btn ink" id="evwa" target="_blank" rel="noopener"></a>
@@ -318,7 +356,11 @@ footer{border-top:1px solid var(--ln);padding:26px 0 96px;font-size:13px;color:v
  <a href="#/gifts" data-r="gifts"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg><span data-t="t4"></span></a>
  <a href="#/contact" data-r="contact"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.2 8L3 21l1.1-4.6A9 9 0 1 1 21 12z"/></svg><span data-t="t5"></span></a>
 </nav>
-<footer><div class="wrap ft"><img src="logo.png" alt="Beirut Lumière" style="height:40px;width:auto;display:block"><span data-t="foot"></span></div></footer>
+<footer class="ftx"><div class="wrap"><p class="nm" data-t="foot_n"></p><div class="ci">
+ <a href="https://wa.me/9613266637" target="_blank" rel="noopener"><span class="fi" id="fwa"></span><div><small data-t="f_c"></small><span dir="ltr">+961 3 266 637</span></div></a>
+ <a href="https://instagram.com/beirutlumiere" target="_blank" rel="noopener"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><div><small data-t="c2"></small><span>@beirutlumiere</span></div></a>
+ <a href="https://maps.app.goo.gl/gB9HiBJDCHGxSYPs8" target="_blank" rel="noopener"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><div><small data-t="c3"></small><span data-t="addr"></span></div></a>
+</div></div></footer>
 <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
 <script>
 const IMG={"arch": "arch.jpg", "black-forest": "black-forest.jpg", "blanket": "blanket.jpg", "cranberry": "cranberry.jpg", "ev-bunny": "ev-bunny.jpg", "ev-fairy": "ev-fairy.jpg", "ev-italian": "ev-italian.jpg", "ev-lemon": "ev-lemon.jpg", "ev-midnight-palms": "ev-midnight-palms.jpg", "ev-pearl-ever": "ev-pearl-ever.jpg", "ev-pearl-sea": "ev-pearl-sea.jpg", "ev-peony": "ev-peony.jpg", "ev-silver-bloom": "ev-silver-bloom.jpg", "fantasy-straight": "fantasy-straight.jpg", "fantasy-twisted": "fantasy-twisted.jpg", "giftbox": "giftbox.jpg", "gilded": "gilded.jpg", "gold-silver": "gold-silver.jpg", "golden-bee": "golden-bee.jpg", "olive-pillars": "olive-pillars.jpg", "rainbow-tapers": "rainbow-tapers.jpg", "silver-tulip": "silver-tulip.jpg", "textured": "textured.jpg", "tulip": "tulip.jpg", "twisted": "twisted.jpg"};
@@ -326,7 +368,7 @@ const WA='9613266637',wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,
 const WAI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
 const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const I={candle:'<rect x="8.5" y="10" width="7" height="11" rx="1"/><path d="M12 10V8M12 6.5c-.9-.8-.9-2 0-3.5.9 1.5.9 2.7 0 3.5z"/>',rings:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10.5 5.5l1.5-2 1.5 2-1.5 1.5z"/>',moon:'<path d="M15 4a8 8 0 1 0 5 13A7 7 0 0 1 15 4z"/>',gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',case:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/>',plus:'<path d="M12 5v14M5 12h14"/>',heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',cake:'<path d="M4 21h16M5 21v-7h14v7M5 17.5c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0M12 14v-3.5"/><path d="M12 8c-.9-.8-.9-2 0-3.3.9 1.3.9 2.5 0 3.3z"/>',glass:'<path d="M8 3h8l-.8 6.2a3.2 3.2 0 0 1-6.4 0zM12 12.5V20M8.5 21h7"/>'};
-const T={en:{t1:'Home',t2:'Candles',t3:'Events',t4:'Gifts',t5:'Contact',ow_eb:'our work',ow_p:'Candles to keep or give, and events styled to match your vision.',ow_c:'View our work',ow_ig:'View on Instagram',hc_p:'Creative, structural candles, poured by hand with love and detail, and fully customizable.',g_p2:'Pick the perfect occasion for a candle gift.',s_pick:'Pick a scent to discover its notes.',more_t:'& so much more!',more_s:'Explore the full collection on Instagram',yc_t:'Yalla, reach out.',yc_p:'Let’s create something amazing together.',yc_c:'Contact us',see_all:'See all candles',e_go:'See our events',o_eb:'my orders',o_t:'Your orders',o_p:'Track your orders here. Tap “Order again” to reorder on WhatsApp.',st_p:'Being prepared',st_o:'Out for delivery',st_d:'Delivered',again:'Order again',ord:'Order',ac_det:'My details',ac_ph:'Phone',ac_ad:'Address',ac_adv:'Achrafieh, Beirut',ac_sc:'Favourite scent',ac_scv:'Gemmayzeh Nights',ac_ord:'View my orders',ac_lang:'Language',ac_help:'Need help?',ac_demo:'Preview with example details. Customers will see their own orders here.',msg_a:n=>`Hello Beirut Lumière! I'd like to order again: ${n}`,n1:'about',n2:'candles',n3:'events',n4:'contact',
+const T={en:{t1:'Home',t2:'Candles',t3:'Events',t4:'Gifts',t5:'Contact',a_cta:'Learn about us',foot_n:'Beirut Lumière',f_c:'Contact us',ow_eb:'our work',ow_p:'Candles to keep or give, and events styled to match your vision.',ow_c:'View our work',ow_ig:'View on Instagram',hc_p:'Creative, structural candles, poured by hand with love and detail, and fully customizable.',g_p2:'Pick the perfect occasion for a candle gift.',s_pick:'Pick a scent to discover its notes.',more_t:'& so much more!',more_s:'Explore the full collection on Instagram',yc_t:'Yalla, reach out.',yc_p:'Let’s create something amazing together.',yc_c:'Contact us',see_all:'See all candles',e_go:'See our events',o_eb:'my orders',o_t:'Your orders',o_p:'Track your orders here. Tap “Order again” to reorder on WhatsApp.',st_p:'Being prepared',st_o:'Out for delivery',st_d:'Delivered',again:'Order again',ord:'Order',ac_det:'My details',ac_ph:'Phone',ac_ad:'Address',ac_adv:'Achrafieh, Beirut',ac_sc:'Favourite scent',ac_scv:'Gemmayzeh Nights',ac_ord:'View my orders',ac_lang:'Language',ac_help:'Need help?',ac_demo:'Preview with example details. Customers will see their own orders here.',msg_a:n=>`Hello Beirut Lumière! I'd like to order again: ${n}`,n1:'about',n2:'candles',n3:'events',n4:'contact',
 h_eb:'hand-poured in beirut',h_t:'We light the scene.',h_p:'A Beirut-based atelier creating sculptural, one-of-a-kind candles. For your home, as a gift, or styled across your next event, each piece is made to be remembered.',h_c1:'Start shopping',h_c2:'Reach out',
 a_eb:'about',a_t:'A creative atelier lighting up Beirut.',a_p1:'A Beirut-based atelier creating sculptural, one-of-a-kind candles, poured by hand in small batches. For your home, as a gift or for your next event, each piece is made to be remembered.',a_p2:'The same light goes into our events. We style weddings, engagements, iftars and private dinners with candles, lanterns and warm, simple tablescapes, and we take care of everything from setup to pickup.',m1:'Candles for your home',m2:'Gifts, wrapped & personalized',m3:'Events, styled end to end',
 w_eb:'our candles',w_t:'Made by hand, made to stand out.',c_p:'Creative, structural candles, poured by hand with love and detail, and fully customizable. Tap “Order on WhatsApp” and we’ll confirm availability and delivery.',
@@ -347,7 +389,7 @@ ev_c:'Reach out on WhatsApp',msg_e:'Hello Beirut Lumière! I’d like to enquire
 r_eb:'contact',r_t:'Ready to light up with us?',r_p:'Send us the details on WhatsApp. We’ll aim to reply as quickly as possible with a quote.',
 f_n:'Your name',f_o:'Occasion',f_d:'Date',f_g:'Guests (optional)',f_v:'Venue or area (optional)',f_m:'Tell us more about what you’re planning',f_s:'Chat on WhatsApp',f_h:'Opens WhatsApp with your details filled in.',f_e:'Add your name so we know who to reply to.',opts:['A gift','For myself'],
 k:['Name','Occasion','Date','Guests','Venue','Notes'],c1:'Message us',c2:'Follow us',c3:'Visit us',addr:'Koraytem, Beirut, Lebanon',foot:'Candles & events · Beirut, Lebanon'},
-ar:{t1:'الرئيسية',t2:'الشموع',t3:'المناسبات',t4:'الهدايا',t5:'تواصل',ow_eb:'أعمالنا',ow_p:'شموع تقتنيها أو تهديها، ومناسبات ننسّقها لتطابق رؤيتك.',ow_c:'شاهد أعمالنا',ow_ig:'شاهدوا على إنستغرام',hc_p:'شموع إبداعية بتصاميم منحوتة، مصبوبة يدوياً بحبّ وعناية بالتفاصيل، وقابلة للتخصيص بالكامل.',g_p2:'اختر المناسبة المثالية لهدية من الشموع.',s_pick:'اختر رائحة لتكتشف مكوّناتها.',more_t:'وأكثر بكثير!',more_s:'اكتشفوا المجموعة كاملة على إنستغرام',yc_t:'يلّا، تواصلوا معنا.',yc_p:'لنصنع معاً شيئاً مذهلاً.',yc_c:'تواصل معنا',see_all:'شاهد كل الشموع',e_go:'شاهد مناسباتنا',o_eb:'طلباتي',o_t:'طلباتك',o_p:'تابع طلباتك من هنا. اضغط «اطلب مجدداً» لإعادة الطلب عبر واتساب.',st_p:'قيد التحضير',st_o:'في الطريق إليك',st_d:'تم التوصيل',again:'اطلب مجدداً',ord:'طلب',ac_det:'معلوماتي',ac_ph:'الهاتف',ac_ad:'العنوان',ac_adv:'الأشرفية، بيروت',ac_sc:'رائحتي المفضّلة',ac_scv:'ليالي الجميزة',ac_ord:'عرض طلباتي',ac_lang:'اللغة',ac_help:'تحتاج مساعدة؟',ac_demo:'معاينة بمعلومات تجريبية. سيرى كل زبون طلباته هنا.',msg_a:n=>`مرحباً بيروت لوميير! أودّ إعادة طلب: ${n}`,n1:'من نحن',n2:'الشموع',n3:'المناسبات',n4:'تواصل معنا',
+ar:{t1:'الرئيسية',t2:'الشموع',t3:'المناسبات',t4:'الهدايا',t5:'تواصل',a_cta:'تعرّف علينا',foot_n:'بيروت لوميير',f_c:'تواصلوا معنا',ow_eb:'أعمالنا',ow_p:'شموع تقتنيها أو تهديها، ومناسبات ننسّقها لتطابق رؤيتك.',ow_c:'شاهد أعمالنا',ow_ig:'شاهدوا على إنستغرام',hc_p:'شموع إبداعية بتصاميم منحوتة، مصبوبة يدوياً بحبّ وعناية بالتفاصيل، وقابلة للتخصيص بالكامل.',g_p2:'اختر المناسبة المثالية لهدية من الشموع.',s_pick:'اختر رائحة لتكتشف مكوّناتها.',more_t:'وأكثر بكثير!',more_s:'اكتشفوا المجموعة كاملة على إنستغرام',yc_t:'يلّا، تواصلوا معنا.',yc_p:'لنصنع معاً شيئاً مذهلاً.',yc_c:'تواصل معنا',see_all:'شاهد كل الشموع',e_go:'شاهد مناسباتنا',o_eb:'طلباتي',o_t:'طلباتك',o_p:'تابع طلباتك من هنا. اضغط «اطلب مجدداً» لإعادة الطلب عبر واتساب.',st_p:'قيد التحضير',st_o:'في الطريق إليك',st_d:'تم التوصيل',again:'اطلب مجدداً',ord:'طلب',ac_det:'معلوماتي',ac_ph:'الهاتف',ac_ad:'العنوان',ac_adv:'الأشرفية، بيروت',ac_sc:'رائحتي المفضّلة',ac_scv:'ليالي الجميزة',ac_ord:'عرض طلباتي',ac_lang:'اللغة',ac_help:'تحتاج مساعدة؟',ac_demo:'معاينة بمعلومات تجريبية. سيرى كل زبون طلباته هنا.',msg_a:n=>`مرحباً بيروت لوميير! أودّ إعادة طلب: ${n}`,n1:'من نحن',n2:'الشموع',n3:'المناسبات',n4:'تواصل معنا',
 h_eb:'مصبوبة يدوياً في بيروت',h_t:'نضيء المشهد.',h_p:'أتيليه في بيروت يصنع شموعاً نحتية وفريدة. لبيتك، أو كهدية، أو لتزيين مناسبتك القادمة، كل قطعة مصنوعة لتبقى في الذاكرة.',h_c1:'ابدأ التسوّق',h_c2:'تواصل معنا',
 a_eb:'من نحن',a_t:'أتيليه إبداعي يضيء بيروت.',a_p1:'أتيليه في بيروت يصنع شموعاً نحتية وفريدة، نصبّها يدوياً بكميات صغيرة. لبيتك، أو كهدية، أو لمناسبتك القادمة، كل قطعة مصنوعة لتبقى في الذاكرة.',a_p2:'والضوء نفسه نحمله إلى مناسباتكم. ننسّق الأعراس والخطوبات والإفطارات والعشاءات الخاصة بالشموع والفوانيس وطاولات دافئة وبسيطة، ونتولّى كل شيء من التركيب حتى الاستلام.',m1:'شموع لبيتك',m2:'هدايا مغلّفة ومخصّصة',m3:'مناسبات بتنسيق متكامل',
 w_eb:'شموعنا',w_t:'صُنعت باليد لتتميّز.',c_p:'شموع إبداعية بتصاميم منحوتة، مصبوبة يدوياً بحبّ وعناية بالتفاصيل، وقابلة للتخصيص بالكامل. اضغط «اطلب عبر واتساب» وسنؤكد لك التوفّر والتوصيل.',
@@ -428,7 +470,7 @@ function setLang(l){L=l;const t=T[l],h=document.documentElement;h.lang=l;h.dir=l
  $('scs').innerHTML=SC.map(s=>{const x=l==='ar'?s[2]:s[1];return `<div class="sc" style="--c:${s[0]}"><div class="top"></div><div class="bd"><h3>${x[0]}</h3><p>${x[1]}</p><dl><div><dt>${t.top}</dt><dd>${x[2]}</dd></div><div><dt>${t.base}</dt><dd>${x[3]}</dd></div></dl></div></div>`}).join('');
  $('rail').innerHTML=t.evs.map((e,i)=>`<a class="ev" target="_blank" rel="noopener" href="${wa(t.msg_e)}"><img loading="lazy" decoding="async" src="${IMG[EVI[i]]}" alt=""><span><small>${e[0]}</small>${e[1]}</span></a>`).join('');
  $('steps').innerHTML=t.steps.map((s,i)=>`<div class="st"><b>0${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
- $('evwa').innerHTML=WAI+t.ev_c;$('evwa').href=wa(t.msg_e);$('send').innerHTML=WAI+t.f_s;$('fab').innerHTML=WAI;$('cwa').innerHTML=WAI;$('fab').href=wa(l==='ar'?'مرحباً بيروت لوميير!':'Hello Beirut Lumière!');
+ $('evwa').innerHTML=WAI+t.ev_c;$('evwa').href=wa(t.msg_e);$('send').innerHTML=WAI+t.f_s;$('fab').innerHTML=WAI;$('cwa').innerHTML=WAI;$('fwa').innerHTML=WAI;$('fab').href=wa(l==='ar'?'مرحباً بيروت لوميير!':'Hello Beirut Lumière!');
  const so=$('fo').selectedIndex;$('fo').innerHTML=[...t.opts,...t.occ.map(o=>o[0])].map(o=>`<option>${o}</option>`).join('');if(so>0)$('fo').selectedIndex=so;
  grid();custom();try{localStorage.setItem('bl-l',l)}catch(e){}}
 const OR=[['1057',0,1,'08/12','st_o'],['1042',7,2,'30/11','st_d'],['1031',5,1,'18/11','st_d']];
@@ -436,7 +478,13 @@ function orders(){const t=T[L];$('olist').innerHTML=OR.map(o=>{const p=P[o[1]],n
 function route(){let h=location.hash.replace(/^#\/?/,'').split('/');let v=h[0]||'home';if(!document.querySelector(`.view[data-v="${v}"]`))v='home';
  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.dataset.v===v));document.querySelectorAll('[data-r]').forEach(e=>e.classList.toggle('on',e.dataset.r===v));
  const sub=h[1]&&document.getElementById(h[1]);if(sub)setTimeout(()=>sub.scrollIntoView(),30);else window.scrollTo(0,0)}
-window.addEventListener('hashchange',route);
+window.addEventListener('hashchange',()=>{document.querySelector('header').classList.remove('open');route()});
+function slide(b,d){const el=b.parentElement.querySelector('.hcar,.rail');const c=el.firstElementChild;const st=c?c.getBoundingClientRect().width+14:260;const rtl=document.documentElement.dir==='rtl'?-1:1;const max=el.scrollWidth-el.clientWidth,pos=Math.abs(el.scrollLeft);
+ if(d>0&&pos>=max-4)return el.scrollTo({left:0,behavior:'smooth'});if(d<0&&pos<=4)return el.scrollTo({left:rtl*max,behavior:'smooth'});el.scrollBy({left:d*rtl*st,behavior:'smooth'})}
+(function(){const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm)return;
+ document.querySelectorAll('.car-wrap').forEach((w,i)=>{let p=false;['touchstart','mouseenter','focusin'].forEach(e=>w.addEventListener(e,()=>p=true,{passive:true}));w.addEventListener('mouseleave',()=>p=false);w.addEventListener('touchend',()=>setTimeout(()=>p=false,4000),{passive:true});
+  setInterval(()=>{if(!p&&!document.hidden&&w.offsetParent)slide(w.querySelector('.cbtn.n'),1)},3200+i*250)})})();
+
 route();let s0='en';try{s0=localStorage.getItem('bl-l')||'en'}catch(e){}setLang(s0==='ar'?'ar':'en');
 if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting)));io.observe($('hs'));io.observe($('cp'))}
 </script>
