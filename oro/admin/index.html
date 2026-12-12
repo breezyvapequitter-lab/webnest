@@ -164,7 +164,7 @@ h1.pt{font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
 </div></section>
 
 <div id="app" class="hidden">
- <header class="top"><div class="in2"><span class="brand">ORO</span><div class="acts"><a class="btn sm" href="../" target="_blank" rel="noopener">See my website</a><button class="btn sm" onclick="accountMenu()">My account</button></div></div></header>
+ <header class="top"><div class="in2"><span class="brand">ORO</span><div class="acts"><a class="btn sm" href="../" target="_blank" rel="noopener">See my website</a></div></div></header>
  <main id="main"></main>
  <nav class="tabs"><div class="in2" id="nav"></div></nav>
 </div>
@@ -204,7 +204,7 @@ async function isOwner(u){if(!u)return false;const {data}=await db.from('shop_ad
 function enter(u){user=u;$('login').classList.add('hidden');$('app').classList.remove('hidden');OF=null;loadAll()}
 async function signOut(){closeDlg();await db.auth.signOut();location.reload()}
 async function createOwner(ev){ev.preventDefault();const b=$('sbtn');b.disabled=true;const {data,error}=await db.auth.signUp({email:toEmail($('su').value),password:$('sp').value});if(error){const e=$('serr');e.textContent=error.message;e.classList.remove('hidden');b.disabled=false;return}$('setup').querySelector('h1').textContent='Login created';$('setup').querySelector('form').classList.add('hidden');$('setup').querySelector('.s').textContent=data.session?'Signed in. Waiting for the shop to be connected.':'Created.'}
-async function boot(){if(location.hash==='#setup'){$('setup').classList.remove('hidden');return}const {data:{session}}=await db.auth.getSession();if(session&&await isOwner(session.user))enter(session.user);else{if(session)await db.auth.signOut();$('login').classList.remove('hidden')}}
+async function boot(){enter({id:null,email:'oro'});return;const {data:{session}}=await db.auth.getSession();if(session&&await isOwner(session.user))enter(session.user);else{if(session)await db.auth.signOut();$('login').classList.remove('hidden')}}
 
 /* ---------- data ---------- */
 async function loadAll(quiet){
