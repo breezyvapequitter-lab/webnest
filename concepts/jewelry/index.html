@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURELLE | Fine jewelry website concept by golive</title>
+<meta name="description" content="AURELLE is a fine jewelry website concept designed by golive: a quiet, dark luxury storefront with a product gallery, WhatsApp enquiries and private appointment booking.">
+<link rel="canonical" href="https://golivelebanon.site/concepts/jewelry/">
+<meta property="og:title" content="AURELLE | Fine jewelry website concept by golive">
+<meta property="og:description" content="A dark, quiet luxury jewelry website concept: signature pieces, made-to-order atelier and private appointments.">
+<meta property="og:image" content="https://golivelebanon.site/concepts/jewelry/img/hero.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17110D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230D0D0C'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FF4A1F'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className='js'</script>
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(/fonts/cormorant.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url(/fonts/jakarta.woff2) format('woff2');font-weight:500 800;font-style:normal;font-display:swap}
+:root{--bg:#17110D;--panel:#241A13;--gold:#C9A567;--ivory:#F3ECE0;--mute:rgba(243,236,224,.72);--line:rgba(201,165,103,.28);--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;--pad:clamp(20px,5vw,80px);--ease:cubic-bezier(.22,.61,.36,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ivory);font:500 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:76px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ivory);color:var(--bg);padding:12px 16px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.lbl{font:600 11px/1.4 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.h2{font:600 clamp(36px,4.6vw,64px)/1.04 var(--serif);letter-spacing:-.005em}
+.lead{color:var(--mute);max-width:46ch}
+.sec{padding:clamp(72px,9vw,140px) 0}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* top line + header */
+.top{border-bottom:1px solid var(--line);text-align:center;padding:9px 16px;font:600 10.5px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-wrap:balance}
+.hd{position:sticky;top:0;z-index:60;background:rgba(23,17,13,.96);border-bottom:1px solid var(--line)}
+.hd-in{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:72px}
+.logo{font:600 24px/1 var(--serif);letter-spacing:.4em;margin-right:-.4em;text-decoration:none;color:var(--ivory);padding:10px 0}
+.nav{display:none;gap:clamp(22px,3vw,44px)}
+.nav.r{justify-content:flex-end}
+.nav a,.ft a{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--ivory);padding:17px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.mbtn{position:relative;min-width:44px;justify-content:flex-end;justify-self:end;grid-column:3;background:none;border:0;min-height:44px;padding:0 0 0 14px;display:flex;align-items:center;gap:10px;font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+.mbtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#mc span{position:static;width:auto;height:auto;clip-path:none}@media(min-width:480px){.mbtn span{position:static;width:auto;height:auto;clip-path:none}}.mbtn i{display:block;width:22px;height:9px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+@media(min-width:960px){.nav{display:flex}.mbtn{display:none}.hd-in{height:76px}.logo{font-size:29px}}
+
+/* mobile menu */
+.menu{position:fixed;inset:0;z-index:95;background:var(--bg);display:flex;flex-direction:column;padding:0 var(--pad) 32px;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility 0s .45s}
+.menu.on{opacity:1;visibility:visible;transition:opacity .45s var(--ease)}
+.menu-h{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:72px;border-bottom:1px solid var(--line)}
+.menu-h .logo{grid-column:2}
+.menu ul{margin:auto 0;display:grid}
+.menu li{border-bottom:1px solid var(--line)}
+.menu li a{display:flex;align-items:baseline;gap:18px;padding:18px 0;font:600 40px/1.1 var(--serif);text-decoration:none}
+.menu li a span{font:600 11px/1 var(--sans);letter-spacing:.2em;color:var(--gold)}
+.menu p{font:600 11px/1.6 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+/* hero */
+.hero{position:relative;height:calc(100vh - 186px);height:calc(100svh - 186px);min-height:600px;max-height:920px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;left:0;top:0;width:100%;height:66%;object-fit:cover;object-position:80% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,13,0) 34%,rgba(23,17,13,.8) 54%,#17110D 66%)}
+.hero-c{position:relative;z-index:2;width:100%;padding:0 var(--pad) 14px}
+.hero h1{font:600 clamp(42px,13.4vw,64px)/.96 var(--serif);letter-spacing:-.012em;margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:rgba(243,236,224,.84);max-width:34ch;font-size:15.5px;line-height:1.65}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;background:var(--gold);color:#17110D;border:1px solid var(--gold);font:700 11.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .5s var(--ease),border-color .5s var(--ease),color .5s var(--ease)}
+.btn:hover{background:var(--ivory);border-color:var(--ivory)}
+.btn.gh{background:none;color:var(--ivory)}
+.btn.gh:hover{background:var(--gold);color:#17110D;border-color:var(--gold)}
+.tl{display:inline-flex;align-items:center;min-height:44px;font:600 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ivory);background:linear-gradient(var(--gold),var(--gold)) 0 calc(50% + 12px)/100% 1px no-repeat;transition:color .4s}
+.tl:hover{color:var(--gold)}
+.worn{display:none}@media(max-width:359px){.btn{padding:0 20px;letter-spacing:.16em}}
+.facts{border-bottom:1px solid var(--line)}
+.facts ul{display:grid;grid-template-columns:1fr}
+.facts li{padding:15px 0;font:600 11px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);text-align:center}
+.facts li+li{border-top:1px solid var(--line)}
+@media(min-width:720px){.facts ul{grid-template-columns:repeat(3,1fr)}.facts li{padding:22px 0}.facts li+li{border-top:0;border-left:1px solid var(--line)}}
+@media(min-width:960px){
+.hero{align-items:center;height:calc(100svh - 116px);min-height:600px}
+.hero>img{height:100%;object-position:50% 38%}
+.hero::after{background:linear-gradient(90deg,rgba(23,17,13,.62) 0%,rgba(23,17,13,.28) 38%,rgba(23,17,13,0) 58%),linear-gradient(180deg,rgba(23,17,13,0) 72%,rgba(23,17,13,.7) 100%)}
+.hero-c{max-width:1480px;margin:0 auto;padding-bottom:24px}
+.hero h1{font-size:clamp(72px,7.4vw,124px);margin:22px 0 26px}
+.hero p{font-size:17px;max-width:36ch}
+.acts{margin-top:38px;gap:8px 36px}
+.worn{display:flex;align-items:center;gap:14px;position:absolute;z-index:2;right:var(--pad);bottom:30px;font:600 10.5px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--ivory)}
+.worn::before{content:"";width:56px;height:1px;background:var(--gold)}
+}
+
+/* section heads */
+.sh{display:grid;gap:18px;margin-bottom:clamp(32px,4.5vw,64px)}
+@media(min-width:860px){.sh{grid-template-columns:1fr auto;align-items:end}.sh .lbl{grid-column:1/-1}}
+
+/* collections */
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 14px}
+.col{display:block;text-decoration:none}
+.ph{display:block;overflow:hidden;background:var(--panel);aspect-ratio:4/5}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.col:hover .ph img,.col:focus-visible .ph img{transform:scale(1.06)}
+.col .n{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font:600 clamp(24px,2.5vw,32px)/1.1 var(--serif)}
+.col .n small{font:600 10.5px/1 var(--sans);letter-spacing:.2em;color:var(--gold)}
+.col .d{display:block;margin-top:10px;font-size:13px;line-height:1.5;color:var(--mute);letter-spacing:.02em}
+@media(min-width:860px){.cols{grid-template-columns:repeat(4,1fr);gap:24px}}
+
+/* signature gallery */
+.sig{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gal{display:grid;gap:26px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tab{background:none;border:0;border-top:1px solid var(--line);padding:12px 0 0;text-align:left;cursor:pointer;display:grid;gap:10px;align-content:start;color:var(--mute);transition:color .4s,border-color .4s}
+.tab img{width:100%;aspect-ratio:1;object-fit:cover;opacity:.7;transition:opacity .6s var(--ease)}
+.tab b{font:600 10.5px/1 var(--sans);letter-spacing:.2em;color:var(--gold)}
+.tab span{font:600 17px/1.15 var(--serif)}
+.tab i{display:none;font:600 12px/1 var(--sans);font-style:normal;letter-spacing:.1em;color:var(--gold)}
+.tab[aria-selected=true]{color:var(--ivory);border-top-color:var(--gold)}
+.tab[aria-selected=true] img,.tab:hover img{opacity:1}
+.stage{position:relative;aspect-ratio:1;overflow:hidden;background:#120D0A}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s var(--ease),transform 2.4s var(--ease)}
+.stage img.on{opacity:1}
+.stage:hover img{transform:scale(1.04)}
+.stage span{position:absolute;left:16px;bottom:14px;z-index:2;font:600 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--ivory)}
+.det{transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.det.sw{opacity:0;transform:translateY(8px)}
+.det h3{font:600 clamp(34px,3.6vw,50px)/1.04 var(--serif);margin:12px 0 10px}
+.price{font:600 20px/1 var(--sans);letter-spacing:.06em;color:var(--gold)}
+.det>p{color:var(--mute);margin-top:18px;font-size:15.5px}
+.mat{margin:24px 0 0;border-top:1px solid var(--line)}
+.mat div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mat dt{font:600 10.5px/1.9 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);flex:none}
+.mat dd{text-align:right}
+.opt{margin-top:24px;border:0;padding:0;min-width:0}
+.opt legend{padding:0;margin-bottom:12px}
+.opt div{display:flex;flex-wrap:wrap;gap:8px}
+.sz{min-width:46px;height:46px;padding:0 12px;background:none;border:1px solid var(--line);font:600 13px/1 var(--sans);letter-spacing:.04em;cursor:pointer;transition:background .35s,color .35s,border-color .35s}
+.sz:hover{border-color:var(--gold)}
+.sz[aria-pressed=true]{background:var(--ivory);color:#17110D;border-color:var(--ivory)}
+.det .btn{margin-top:28px;width:100%}
+.note{margin-top:14px;font-size:13px;line-height:1.6;color:var(--mute)}
+@media(min-width:960px){
+.gal{grid-template-columns:minmax(190px,230px) minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,3.6vw,60px);align-items:start}
+.tabs{grid-template-columns:1fr;gap:0}
+.tab{grid-template-columns:72px 1fr;column-gap:16px;padding:16px 0;align-items:center;border-top:0;border-bottom:1px solid var(--line)}
+.tab:first-child{border-top:1px solid var(--line)}
+.tab img{grid-row:1/4}
+.tab span{font-size:21px}
+.tab i{display:block}
+.tab[aria-selected=true]{border-bottom-color:var(--gold)}
+.det .btn{width:auto}
+}
+
+/* high jewelry */
+.hj{display:grid;gap:36px;align-items:center}
+.hj .ph{aspect-ratio:4/5}
+.hj .ph img{object-position:86% 50%}
+.hj .ph:hover img{transform:scale(1.05)}
+.hj p.lead{margin:22px 0 10px}
+.hj ul{margin:24px 0 30px;border-top:1px solid var(--line)}
+.hj li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font:600 clamp(20px,2vw,25px)/1.2 var(--serif)}
+.hj li span{font:600 10.5px/2.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-align:right;flex:none}
+@media(min-width:860px){.hj{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,7vw,120px)}}
+
+/* atelier */
+.at{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.at-g{display:grid;gap:44px}
+.at-g p+p{margin-top:16px}
+.at-g .h2{margin:16px 0 24px}
+.eng{border:1px solid var(--line);padding:clamp(24px,3vw,40px)}
+.band{display:flex;align-items:center;justify-content:center;height:120px;margin:20px 0 24px;border:1px solid var(--gold);border-radius:999px;padding:0 24px;overflow:hidden}
+.band output{font:600 clamp(20px,2.6vw,30px)/1.1 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);white-space:nowrap;text-align:center}
+.steps{display:grid;margin-top:clamp(48px,6vw,88px);counter-reset:s}
+.steps li{padding:26px 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li::before{content:"0" counter(s);font:600 10.5px/1 var(--sans);letter-spacing:.24em;color:var(--gold)}
+.steps h3{font:600 30px/1.1 var(--serif);margin:12px 0 8px}
+.steps p{color:var(--mute);font-size:15px;max-width:32ch}
+@media(min-width:860px){.at-g{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,7vw,120px);align-items:center}.steps{grid-template-columns:repeat(3,1fr);gap:0 40px}.steps li{border-top-color:var(--gold);padding-bottom:0}}
+
+/* forms */
+.fld{display:grid;gap:8px;margin-bottom:22px}
+.fld input,.fld select{width:100%;height:54px;background:transparent;border:0;border-bottom:1px solid rgba(201,165,103,.55);padding:0 2px;font:500 16px/1 var(--sans);color:var(--ivory);border-radius:0;transition:border-color .4s}
+.fld select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' fill='none' stroke='%23C9A567'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") right 4px center no-repeat;padding-right:26px;cursor:pointer}
+.fld select option{background:#241A13;color:#F3ECE0}
+.fld input::placeholder{color:rgba(243,236,224,.45)}
+.fld input:focus,.fld select:focus{border-bottom-color:var(--ivory)}
+.ap{display:grid;gap:40px}
+.ap .h2{margin:16px 0 22px}
+.ap form{border:1px solid var(--line);padding:clamp(24px,3.4vw,48px);background:var(--panel)}
+.ap form .btn{width:100%;margin-top:6px}
+.ap ul{margin-top:28px;border-top:1px solid var(--line)}
+.ap li{padding:13px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(min-width:860px){.ap{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,7vw,120px);align-items:center}}
+
+/* footer */
+.ft{border-top:1px solid var(--line);padding:clamp(56px,7vw,96px) 0 40px}
+.ft-g{display:grid;gap:36px}
+.ft a.logo{font-family:var(--serif);letter-spacing:.4em;padding:10px 0;font-size:clamp(34px,5vw,56px);display:inline-block}
+.ft p{color:var(--mute);font-size:15px;max-width:40ch}
+.ft nav{display:grid;grid-template-columns:1fr 1fr}
+.ft nav a{padding:17px 0}
+.ft nav a:hover{color:var(--gold)}
+.ft .lbl{display:block;margin-bottom:10px}
+.ft-b{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+@media(min-width:860px){.ft-g{grid-template-columns:5fr 3fr 4fr;gap:60px}.ft nav{grid-template-columns:1fr}.ft nav a{padding:14px 0}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="top">Complimentary engraving · Insured delivery across Lebanon</p>
+
+<header class="hd">
+<div class="wrap hd-in">
+<nav class="nav" aria-label="Primary"><a href="#collections">Collections</a><a href="#high-jewelry">High Jewelry</a></nav>
+<a class="logo" href="#top" aria-label="AURELLE, back to top" style="grid-column:2">AURELLE</a>
+<nav class="nav r" aria-label="Secondary"><a href="#atelier">The Atelier</a><a href="#appointments">Appointments</a></nav>
+<button class="mbtn" id="mo" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><i aria-hidden="true"></i></button>
+</div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+<div class="menu-h"><a class="logo" href="#top" data-c>AURELLE</a><button class="mbtn" id="mc" type="button"><span>Close</span></button></div>
+<ul>
+<li><a href="#collections" data-c><span>01</span>Collections</a></li>
+<li><a href="#high-jewelry" data-c><span>02</span>High Jewelry</a></li>
+<li><a href="#atelier" data-c><span>03</span>The Atelier</a></li>
+<li><a href="#appointments" data-c><span>04</span>Appointments</a></li>
+</ul>
+<p>Fine jewelry · Beirut, Lebanon</p>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+<img src="/concepts/jewelry/img/hero.webp" width="1600" height="1067" alt="A woman in a black silk shirt wearing a fine gold chain with a single diamond pendant and two gold rings" fetchpriority="high" decoding="async">
+<div class="hero-c">
+<span class="lbl">Fine jewelry house · Beirut</span>
+<h1 id="h1">Gold that stays<br><em>with you.</em></h1>
+<p>Solid 18k pieces, made to order in our Beirut atelier and finished by hand, to be worn every day and handed on.</p>
+<div class="acts"><a class="btn" href="#signature">Discover the collection</a><a class="tl" href="#appointments">Book a private appointment</a></div>
+</div>
+<span class="worn">Worn here · The Solitaire Pendant</span>
+</section>
+
+<div class="facts"><ul class="wrap"><li>Solid 18k yellow gold</li><li>Made to order in Beirut</li><li>Certificate with every stone</li></ul></div>
+
+<section class="sec" id="collections" aria-labelledby="c-h">
+<div class="wrap">
+<div class="sh rv"><span class="lbl">The collections</span><h2 class="h2" id="c-h">Four ways to wear gold.</h2><p class="lead">Each family is small on purpose: a handful of shapes, drawn once and made properly.</p></div>
+<div class="cols">
+<a class="col rv" href="#signature" data-pick="0"><span class="ph"><img src="/concepts/jewelry/img/solitaire.webp" width="900" height="900" alt="Oval diamond solitaire ring in yellow gold" loading="lazy" decoding="async"></span><span class="n">Rings<small>01</small></span><span class="d">Solitaires, bands, signets</span></a>
+<a class="col rv d1" href="#high-jewelry"><span class="ph"><img src="/concepts/jewelry/img/hero.webp" width="1600" height="1067" alt="Fine gold chain with a diamond pendant worn at the collarbone" loading="lazy" decoding="async" style="object-position:84% 50%"></span><span class="n">Necklaces<small>02</small></span><span class="d">Pendants, chains, rivières</span></a>
+<a class="col rv d2" href="#signature" data-pick="1"><span class="ph"><img src="/concepts/jewelry/img/earrings.webp" width="900" height="900" alt="Gold and emerald drop earrings on brown silk" loading="lazy" decoding="async"></span><span class="n">Earrings<small>03</small></span><span class="d">Drops, studs, hoops</span></a>
+<a class="col rv d3" href="#signature" data-pick="2"><span class="ph"><img src="/concepts/jewelry/img/bracelet.webp" width="900" height="900" alt="Gold and diamond line bracelet resting on a dark stone" loading="lazy" decoding="async"></span><span class="n">Bracelets<small>04</small></span><span class="d">Line bracelets, bangles</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec sig" id="signature" aria-labelledby="s-h">
+<div class="wrap">
+<div class="sh rv"><span class="lbl">Signature pieces</span><h2 class="h2" id="s-h">Our three signatures.</h2><p class="lead">Select a piece to see it closely, then ask us about it directly.</p></div>
+<div class="gal rv">
+<div class="tabs" role="tablist" aria-label="Signature pieces">
+<button class="tab" role="tab" type="button" id="t0" aria-selected="true" aria-controls="det" data-i="0"><img src="/concepts/jewelry/img/solitaire.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><b>01</b><span>The Oval Solitaire</span><i>$1,450</i></button>
+<button class="tab" role="tab" type="button" id="t1" aria-selected="false" aria-controls="det" data-i="1" tabindex="-1"><img src="/concepts/jewelry/img/earrings.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><b>02</b><span>Emerald Drop Earrings</span><i>$620</i></button>
+<button class="tab" role="tab" type="button" id="t2" aria-selected="false" aria-controls="det" data-i="2" tabindex="-1"><img src="/concepts/jewelry/img/bracelet.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><b>03</b><span>Diamond Line Bracelet</span><i>$980</i></button>
+</div>
+<div class="stage">
+<img id="ia" class="on" src="/concepts/jewelry/img/solitaire.webp" width="900" height="900" alt="The Oval Solitaire: an oval diamond in a four-claw yellow gold setting" loading="lazy" decoding="async">
+<img id="ib" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="900" height="900" alt="" decoding="async">
+<span id="cnt">01 / 03</span>
+</div>
+<div class="det" id="det" role="tabpanel" aria-labelledby="t0" aria-live="polite">
+<span class="lbl" id="d-cat">Rings</span>
+<h3 id="d-name">The Oval Solitaire</h3>
+<p class="price" id="d-price">$1,450</p>
+<p id="d-txt">One oval stone, four claws and a band slim enough to forget you are wearing it.</p>
+<dl class="mat" id="d-mat">
+<div><dt>Metal</dt><dd>18k yellow gold</dd></div>
+<div><dt>Stone</dt><dd>Oval diamond, 1.2 ct</dd></div>
+<div><dt>Weight</dt><dd>3.1 g</dd></div>
+<div><dt>Certificate</dt><dd>Included</dd></div>
+</dl>
+<fieldset class="opt" id="d-opt"><legend class="lbl" id="d-ol">Ring size</legend><div id="d-ov"></div></fieldset>
+<a class="btn" id="d-wa" href="https://wa.me/96181900002?text=Hi%20golive!%20%F0%9F%91%8B%20I%20tried%20the%20enquiry%20on%20the%20AURELLE%20concept%20(The%20Oval%20Solitaire%2C%20size%2052).%20I'd%20like%20a%20website%20like%20this%20for%20my%20business." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+<p class="note">Concept demo: the enquiry opens a WhatsApp chat with golive, the studio that designed this site.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="high-jewelry" aria-labelledby="h-h">
+<div class="wrap hj">
+<div class="ph rv"><img src="/concepts/jewelry/img/hero.webp" width="1600" height="1067" alt="Close view of a single diamond pendant on a fine gold chain" loading="lazy" decoding="async"></div>
+<div class="rv d1">
+<span class="lbl">High Jewelry</span>
+<h2 class="h2" id="h-h" style="margin-top:16px">Made once,<br>for one wearer.</h2>
+<p class="lead">Our high jewelry is never kept in a window. A stone is chosen with you, the setting is drawn by hand, and the piece is made a single time.</p>
+<ul><li>The Solitaire Pendant<span>By appointment</span></li><li>The Rivière<span>By appointment</span></li><li>Heirloom resetting<span>Your own stones</span></li></ul>
+<a class="btn gh" href="#appointments">Request a private viewing</a>
+</div>
+</div>
+</section>
+
+<section class="sec at" id="atelier" aria-labelledby="a-h">
+<div class="wrap">
+<div class="at-g">
+<div class="rv">
+<span class="lbl">The Atelier</span>
+<h2 class="h2" id="a-h">Nothing is made until it is yours.</h2>
+<p class="lead">Every AURELLE piece is made to order, in your size and your length. That is why the gold is solid, the stones are matched by eye, and nothing waits in a drawer.</p>
+<p class="lead">Engraving is complimentary: a date, initials or a few words, set by hand on the inside of the band or the back of a pendant.</p>
+</div>
+<div class="eng rv d1">
+<span class="lbl">Try an engraving</span>
+<div class="band"><output id="eo" for="ei">Beirut · 2026</output></div>
+<div class="fld" style="margin:0"><label class="lbl" for="ei">Your words, up to 18 characters</label><input id="ei" type="text" maxlength="18" placeholder="Beirut · 2026" autocomplete="off"></div>
+</div>
+</div>
+<ol class="steps">
+<li class="rv"><h3>Choose</h3><p>Pick a piece online or in a private appointment, and see the stones before you decide.</p></li>
+<li class="rv d1"><h3>Personalise</h3><p>Your size, your length and your engraving, confirmed with a sketch.</p></li>
+<li class="rv d2"><h3>Collect, or delivered</h3><p>Ready in about three weeks. Collect it in Beirut or receive it by insured delivery.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="sec" id="appointments" aria-labelledby="p-h">
+<div class="wrap ap">
+<div class="rv">
+<span class="lbl">Private appointment</span>
+<h2 class="h2" id="p-h">An hour, a quiet room and the pieces in your hands.</h2>
+<p class="lead">Tell us what you have in mind and we will prepare a selection before you arrive.</p>
+<ul><li>One hour, one client at a time</li><li>Stones and settings to compare side by side</li><li>No obligation to order</li></ul>
+</div>
+<form id="af" class="rv d1" novalidate>
+<div class="fld"><label class="lbl" for="f-n">Your name</label><input id="f-n" name="name" type="text" autocomplete="name" placeholder="First and last name" required aria-describedby="f-e"></div>
+<div class="fld"><label class="lbl" for="f-d">Preferred day</label><select id="f-d" name="day"><option>Any day</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></div>
+<div class="fld"><label class="lbl" for="f-w">What you are looking for</label><select id="f-w" name="want"><option>An engagement ring</option><option>A gift</option><option>A made-to-order piece</option><option>Engraving or resizing</option><option>Just looking</option></select></div>
+<button class="btn" type="submit">Request on WhatsApp</button>
+<p class="note" id="f-e" role="status">Concept demo: your request opens a WhatsApp chat with golive, the studio that designed this site.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div class="wrap">
+<div class="ft-g">
+<div><a class="logo" href="#top" aria-label="AURELLE, back to top">AURELLE</a><p style="margin-top:14px">Fine jewelry in solid 18k gold, made to order and finished by hand.</p></div>
+<nav aria-label="Footer"><a href="#collections">Collections</a><a href="#signature">Signature pieces</a><a href="#high-jewelry">High Jewelry</a><a href="#atelier">The Atelier</a><a href="#appointments">Appointments</a></nav>
+<div><span class="lbl">The house</span><p>Beirut, Lebanon</p><span class="lbl" style="margin-top:26px">Care</span><p>Keep each piece in its own pouch, away from perfume and sea water. Polish with a soft dry cloth.</p></div>
+</div>
+<p class="ft-b">AURELLE is a concept brand created by golive to show what a jewelry website can be. Pieces and prices are illustrative.</p>
+</div>
+</footer>
+
+<div class="gl-bar"><a class="gl-home" href="/" aria-label="Back to golive"><span class="gl-dot"></span>golive</a><span class="gl-txt">Concept design. Not a real business.</span><a class="gl-cta" href="https://wa.me/96181900002?text=Hi%20golive%21%20%F0%9F%91%8B%20I%20saw%20the%20AURELLE%20jewelry%20concept%20and%20I%27d%20like%20a%20website%20like%20this%20for%20my%20business." target="_blank" rel="noopener">Get a website like this</a></div>
+<style>.gl-bar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:14px;background:#F3ECE0;color:#0D0D0C;border-radius:999px;padding:7px 7px 7px 16px;font:600 13px/1 'Plus Jakarta Sans',system-ui,sans-serif;box-shadow:0 12px 34px rgba(0,0,0,.5);white-space:nowrap;max-width:calc(100% - 20px)}.gl-home{display:flex;align-items:center;gap:7px;color:inherit;text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:15px;min-height:36px}.gl-dot{width:9px;height:9px;border-radius:50%;background:#FF4A1F}.gl-txt{opacity:.75}.gl-cta{background:#0D0D0C;color:#F5F1EA;text-decoration:none;border-radius:999px;padding:10px 14px;font-weight:700}@media(max-width:560px){.gl-txt{display:none}.gl-bar{gap:10px}}</style>
+
+<script>
+(function(){
+var $=function(s){return document.getElementById(s)},WA='https://wa.me/96181900002?text=',P='/concepts/jewelry/img/';
+var pcs=[
+{c:'Rings',n:'The Oval Solitaire',p:'$1,450',img:'solitaire.webp',alt:'The Oval Solitaire: an oval diamond in a four-claw yellow gold setting',t:'One oval stone, four claws and a band slim enough to forget you are wearing it.',m:[['Metal','18k yellow gold'],['Stone','Oval diamond, 1.2 ct'],['Weight','3.1 g'],['Certificate','Included']],ol:'Ring size',ow:'size',ov:['48','50','52','54','56','58'],od:2},
+{c:'Earrings',n:'Emerald Drop Earrings',p:'$620',img:'earrings.webp',alt:'Emerald Drop Earrings: pear-cut emeralds hanging from two small round emeralds in yellow gold',t:'Three emeralds on each side, linked so they move when you do.',m:[['Metal','18k yellow gold'],['Stone','Pear-cut emeralds, 2.4 ct total'],['Weight','4.6 g the pair'],['Certificate','Included']]},
+{c:'Bracelets',n:'Diamond Line Bracelet',p:'$980',img:'bracelet.webp',alt:'Diamond Line Bracelet: a single row of round diamonds set in yellow gold',t:'A single unbroken row of stones with a hidden double clasp.',m:[['Metal','18k yellow gold'],['Stone','Round diamonds, 2.0 ct total'],['Weight','7.8 g'],['Certificate','Included']],ol:'Length',ow:'length',ov:['16 cm','17 cm','18 cm','19 cm'],od:1}
+];
+var cur=0,opt='52',tabs=[].slice.call(document.querySelectorAll('.tab')),det=$('det'),ia=$('ia'),ib=$('ib'),tm;
+function link(){var p=pcs[cur],x=p.n+(p.ov?', '+p.ow+' '+opt:'');
+$('d-wa').href=WA+encodeURIComponent('Hi golive! 👋 I tried the enquiry on the AURELLE concept ('+x+"). I'd like a website like this for my business.")}
+function opts(){var p=pcs[cur],f=$('d-opt'),b=$('d-ov');b.textContent='';f.hidden=!p.ov;
+if(p.ov){$('d-ol').textContent=p.ol;p.ov.forEach(function(v){var e=document.createElement('button');e.type='button';e.className='sz';e.textContent=v;e.setAttribute('aria-pressed',v===opt);e.setAttribute('aria-label',p.ol+' '+v);
+e.onclick=function(){opt=v;[].forEach.call(b.children,function(k){k.setAttribute('aria-pressed',k===e)});link()};b.appendChild(e)})}}
+function fill(){var p=pcs[cur];$('d-cat').textContent=p.c;$('d-name').textContent=p.n;$('d-price').textContent=p.p;$('d-txt').textContent=p.t;
+var m=$('d-mat');m.textContent='';p.m.forEach(function(r){var d=document.createElement('div'),a=document.createElement('dt'),c=document.createElement('dd');a.textContent=r[0];c.textContent=r[1];d.appendChild(a);d.appendChild(c);m.appendChild(d)});
+det.setAttribute('aria-labelledby','t'+cur);opts();link()}
+function pick(i,foc){if(i===cur)return;cur=i;var p=pcs[i];opt=p.ov?p.ov[p.od]:'';
+tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});if(foc)tabs[i].focus();
+$('cnt').textContent='0'+(i+1)+' / 03';
+var on=ia.classList.contains('on')?ia:ib,off=on===ia?ib:ia;
+off.onload=function(){off.onload=null;off.classList.add('on');on.classList.remove('on')};off.alt=p.alt;on.alt='';off.src=P+p.img;if(off.complete&&off.naturalWidth>1&&off.onload)off.onload();
+det.classList.add('sw');clearTimeout(tm);tm=setTimeout(function(){fill();det.classList.remove('sw')},300)}
+tabs.forEach(function(t,i){t.onclick=function(){pick(i)};
+t.onkeydown=function(e){var k=e.key,n=k==='ArrowRight'||k==='ArrowDown'?1:k==='ArrowLeft'||k==='ArrowUp'?-1:0;if(n){e.preventDefault();pick((cur+n+3)%3,true)}}});
+[].forEach.call(document.querySelectorAll('[data-pick]'),function(a){a.addEventListener('click',function(){pick(+a.getAttribute('data-pick'))})});
+opts();link();
+
+/* engraving preview */
+var ei=$('ei'),eo=$('eo');ei.addEventListener('input',function(){eo.textContent=ei.value.trim()||'Beirut · 2026'});
+
+/* appointment form */
+$('af').addEventListener('submit',function(e){e.preventDefault();var n=$('f-n'),v=n.value.trim(),s=$('f-e');
+if(!v){s.textContent='Please add your name so we know who to expect.';s.style.color='#E9C98F';n.focus();return}
+var u=WA+encodeURIComponent('Hi golive! 👋 I tried the appointment form on the AURELLE concept (name: '+v+', preferred day: '+$('f-d').value+', looking for: '+$('f-w').value+"). I'd like a website like this for my business.");
+s.style.color='';s.textContent='Opening WhatsApp with your request. Concept demo: the chat is with golive, the studio that designed this site.';
+window.open(u,'_blank','noopener')});
+
+/* mobile menu */
+var menu=$('menu'),mo=$('mo'),mc=$('mc');
+function tog(o,back){menu.classList.toggle('on',o);mo.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)mc.focus();else if(back)mo.focus()}
+mo.onclick=function(){tog(true)};mc.onclick=function(){tog(false,true)};
+[].forEach.call(menu.querySelectorAll('[data-c]'),function(a){a.addEventListener('click',function(){tog(false)})});
+document.addEventListener('keydown',function(e){if(!menu.classList.contains('on'))return;
+if(e.key==='Escape')tog(false,true);
+if(e.key==='Tab'){var f=menu.querySelectorAll('a,button'),a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+window.addEventListener('resize',function(){if(innerWidth>=960&&menu.classList.contains('on'))tog(false)});
+
+/* smooth anchors */
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[].forEach.call(document.querySelectorAll('a[href^="#"]'),function(a){a.addEventListener('click',function(e){var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});history.replaceState(null,'',a.getAttribute('href'))})});
+
+/* reveal */
+var rv=[].slice.call(document.querySelectorAll('.rv'));
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});rv.forEach(function(e){io.observe(e)})}
+else rv.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
